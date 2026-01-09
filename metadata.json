@@ -1,0 +1,5 @@
+{
+  "name": "Chat2Sheet & AI Insights",
+  "description": "Instantly convert exported WhatsApp chat files into structured spreadsheets and generate AI-powered insights using Gemini.",
+  "requestFramePermissions": []
+}
